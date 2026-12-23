@@ -155,7 +155,19 @@ summary{letter-spacing:-.03em}
 .pilots article:last-child{background:#ffcfac}
 @media(max-width:850px){.hero{padding:25px 0}.copy{width:100%;text-align:center}h1{font-size:clamp(48px,12vw,78px);margin:20px 0}.copy p{font-size:16px;margin:auto}.tick{font-size:13px;padding:5px 8px}.cta{font-size:16px;padding:12px 16px}.game{width:95%;margin-top:30px}.skip{margin-left:16px;font-size:14px}.number{font-size:18px;line-height:36px}#result{font-size:14px}}
 
-.dial{overflow:visible}#spin{overflow:visible}.tick{max-width:29%}#result a{margin-top:6px;color:var(--wine)}.game{padding-bottom:4px}@media(max-width:380px){.tick{font-size:12px;padding:5px 6px}.skip{margin-left:10px}.cta{padding:12px 13px}}header{overflow-x:clip}</style>
+.dial{overflow:visible}#spin{overflow:visible}.tick{max-width:29%}#result a{margin-top:6px;color:var(--wine)}.game{padding-bottom:4px}@media(max-width:380px){.tick{font-size:12px;padding:5px 6px}.skip{margin-left:10px}.cta{padding:12px 13px}}header{overflow-x:clip}
+.objects{list-style:none;margin:22px 0 14px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.objects li{display:flex;align-items:baseline;padding:12px 0;gap:14px;border-top:1px solid var(--line)}
+.objects li>small{flex:none;color:var(--wine);font-weight:bold}
+.objects strong{font-size:16px}
+.objects small{color:#624453}
+.model label,.numbers{display:flex;justify-content:space-between;gap:12px;margin-top:24px;font-weight:600}
+.model input{width:100%;margin:12px 0;accent-color:var(--wine);cursor:pointer}
+.numbers{margin:8px 0 20px}
+.numbers strong{display:block;font-size:clamp(24px,3vw,38px);letter-spacing:-.04em}
+.model .note{color:#644154}
+@media(max-width:700px){.objects{grid-template-columns:1fr}.numbers{display:grid;gap:14px}.model label{align-items:center}.numbers strong{font-size:26px}}
+</style>
 </head>
 <body>
 <header id="top">
@@ -221,22 +233,57 @@ summary{letter-spacing:-.03em}
 </section>
 <section id="income">
 <div class="heading"><span class="number">03</span><h2>Как права приносят доход</h2></div>
-<p class="lead">Пять групп объединяют все 25 примеров из реестра. Раскройте строку, чтобы увидеть источник дохода и границы оценки.</p>
-<details id="marks"><summary>Товарные знаки <span>14 объектов · продажи продукции</span></summary>
+<p class="lead">Раскройте группу, чтобы увидеть все объекты и способы получения дохода. Номера слева соответствуют строкам учебного реестра. Права ПАО на каждый из 25 объектов ещё нужно проверить.</p>
+<details id="marks" open><summary>Товарные знаки <span>14 позиций · продажи продукции</span></summary>
 <div><p><b>ABRAU → игристое вино → продажи в рознице.</b> Знакомое название помогает покупателю найти товар и выбрать более дорогую серию. Под одной маркой можно выводить новые линейки.</p>
-<p>В реестре есть также ABRAU ESTATES и WINEPASS. Регистрация знака сама по себе не доказывает продажи или получение роялти. Для каждого знака нужны сведения об использовании, договорах и продлении охраны.</p></div></details>
+<p>В реестре есть также ABRAU ESTATES и WINEPASS. Регистрация знака сама по себе не доказывает продажи или получение роялти. Для каждого знака нужны сведения об использовании, договорах и продлении охраны.</p>
+<ul class="objects" aria-label="Позиции учебного реестра">
+<li><small>№ 04</small><div><strong>ABRAU</strong><small>Регистрация № 434968</small></div></li>
+<li><small>№ 13</small><div><strong>АБРАУ</strong><small>Регистрация № 1189289</small></div></li>
+<li><small>№ 14</small><div><strong>ABRAU</strong><small>Регистрация № 1186053</small></div></li>
+<li><small>№ 15</small><div><strong>WINEPASS</strong><small>Регистрация № 1233638</small></div></li>
+<li><small>№ 16</small><div><strong>ВИНТЕЛЛЕКТ</strong><small>Регистрация № 1233639</small></div></li>
+<li><small>№ 17</small><div><strong>RUSSKAYA LOZA</strong><small>Регистрация № 360015</small></div></li>
+<li><small>№ 18</small><div><strong>САНГРИЯ РУССКАЯ ЛОЗА САНГРИЯ</strong><small>Регистрация № 398138</small></div></li>
+<li><small>№ 19</small><div><strong>ABRAU ESTATES</strong><small>Номер требует сверки</small></div></li>
+<li><small>№ 20</small><div><strong>ABRAU BREW</strong><small>Номер требует сверки</small></div></li>
+<li><small>№ 21</small><div><strong>ABRAU FIORI</strong><small>Номер требует сверки</small></div></li>
+<li><small>№ 22</small><div><strong>AC ABRAU CLUB EST.1870</strong><small>Номер требует сверки</small></div></li>
+<li><small>№ 23</small><div><strong>АБРАУ АТЕЛЬЕ ВИНА АБРАУ</strong><small>Номер требует сверки</small></div></li>
+<li><small>№ 24</small><div><strong>CUVEE ALEXANDER II</strong><small>Номер требует сверки</small></div></li>
+<li><small>№ 25</small><div><strong>ABRAU JUNIOR ABRAU</strong><small>Номер требует сверки</small></div></li>
+</ul><p class="note">ABRAU встречается дважды, поскольку у знаков разные регистрационные номера. Для позиций 19–25 источник — перечень знаков ПАО в карточке РБК. Их статус и правообладателя нужно сверить по отдельным записям.</p></div></details>
 <details id="software"><summary>Программное обеспечение <span>3 объекта · косвенный эффект</span></summary>
 <div><p><b>Abrau Club → бонусы → повторные покупки.</b> Через клуб можно предлагать гостям дополнительные услуги. Учётные системы помогают контролировать запасы и наличие товара.</p>
-<p>Внедрение 1С:ERP и использование SQL Server описаны у ЗАО «Абрау-Дюрсо». Лицензии нужно сверить с договорами конкретного юридического лица. Продажа собственного ПО сторонним клиентам не подтверждена.</p></div></details>
+<p>Внедрение 1С:ERP и использование SQL Server описаны у ЗАО «Абрау-Дюрсо». Лицензии нужно сверить с договорами конкретного юридического лица. Продажа собственного ПО сторонним клиентам не подтверждена.</p>
+<ul class="objects" aria-label="Позиции учебного реестра">
+<li><small>№ 08</small><div><strong>Приложение Abrau Club</strong><small>Бонусы и повторные покупки</small></div></li>
+<li><small>№ 26</small><div><strong>Лицензия на 1С:ERP</strong><small>Планирование запасов и поставок</small></div></li>
+<li><small>№ 27</small><div><strong>Права на Microsoft SQL Server</strong><small>Хранение данных учётной системы</small></div></li>
+</ul></div></details>
 <details id="knowhow"><summary>Ноу-хау <span>3 объекта · доход в составе продукта</span></summary>
 <div><p><b>Рецептура → Abrau Fresh → продажи новой линейки.</b> Точные пропорции ассамбляжа могут поддерживать узнаваемый вкус премиальной серии. Режимы обработки Zero Alco могут помочь выйти в безалкогольный сегмент.</p>
-<p>Это кандидаты на проверку. Выясняем, какие параметры неизвестны конкурентам, кто ими распоряжается и как ограничен доступ. Сведения о продаже лицензий на рецептуры отсутствуют.</p></div></details>
+<p>Это кандидаты на проверку. Выясняем, какие параметры неизвестны конкурентам, кто ими распоряжается и как ограничен доступ. Сведения о продаже лицензий на рецептуры отсутствуют.</p>
+<ul class="objects" aria-label="Позиции учебного реестра">
+<li><small>№ 09</small><div><strong>Пропорции ассамбляжа</strong><small>Постоянство вкуса при смешивании вин</small></div></li>
+<li><small>№ 31</small><div><strong>Рецептура Abrau Fresh</strong><small>Сочетание ингредиентов новой линейки</small></div></li>
+<li><small>№ 32</small><div><strong>Параметры обработки Abrau Estates Zero Alco</strong><small>Сохранение аромата при удалении алкоголя</small></div></li>
+</ul></div></details>
 <details id="media"><summary>Медиаконтент <span>4 объекта · билеты и туры</span></summary>
 <div><p><b>Фильм «Миры Абрау-Дюрсо» → экскурсия → билет.</b> Аудиогид и инсталляции «Галереи света» можно включать в пакетные туры. Видеоряд шоу фонтанов привлекает гостей, отдельная выручка от него не установлена.</p>
-<p>Для повторного показа и продажи цифровых копий проверяем договоры с авторами, сроки и разрешённые способы использования.</p></div></details>
+<p>Для повторного показа и продажи цифровых копий проверяем договоры с авторами, сроки и разрешённые способы использования.</p>
+<ul class="objects" aria-label="Позиции учебного реестра">
+<li><small>№ 07</small><div><strong>Аудиогид по винным тоннелям</strong><small>Аудиосопровождение экскурсии</small></div></li>
+<li><small>№ 28</small><div><strong>3D-фильм «Миры Абрау-Дюрсо»</strong><small>Показ в составе тура</small></div></li>
+<li><small>№ 29</small><div><strong>Медиаконтент «Галереи света Абрау»</strong><small>Платное посещение экспозиции</small></div></li>
+<li><small>№ 30</small><div><strong>Видеоряд шоу фонтанов</strong><small>Привлечение гостей на курорт</small></div></li>
+</ul><a href="#ideas">Как заработать на аудиогиде отдельно от экскурсии ↓</a></div></details>
 <details id="design"><summary>Дизайн <span>1 объект · ценовая премия требует проверки</span></summary>
 <div><p><b>Этикетка «Арт-коллекции Абрау» → подарочный набор → возможная доплата за оформление.</b> Дизайн можно использовать для ограниченных серий и подарочной упаковки.</p>
-<p>Продажа бутылки не показывает, сколько покупатель заплатил за оформление. Нужны сравнение с обычной упаковкой и проверка разрешений художника на другие форматы.</p></div></details>
+<p>Продажа бутылки не показывает, сколько покупатель заплатил за оформление. Нужны сравнение с обычной упаковкой и проверка разрешений художника на другие форматы.</p>
+<ul class="objects" aria-label="Позиции учебного реестра">
+<li><small>№ 06</small><div><strong>Дизайн «Арт-коллекции Абрау»</strong><small>Оформление лимитированной серии</small></div></li>
+</ul></div></details>
 <details><summary>Сколько могут стоить права <span>Учебная оценка · млн ₽</span></summary>
 <div><p>На ватмане мы сравнили условные затраты на воспроизводство и текущую стоимость трёх равных годовых денежных потоков при ставке 20%.</p>
 <table><thead><tr><th>Группа</th><th>Затраты</th><th>Поток за год</th><th>Доходный метод</th></tr></thead>
@@ -248,20 +295,32 @@ summary{letter-spacing:-.03em}
 <p class="note">Все исходные суммы в этой таблице — допущения команды. Например, 7 / 1,2 + 7 / 1,2² + 7 / 1,2³ ≈ 14,75 млн ₽. Эффекты могут пересекаться, поэтому их нельзя прибавлять к балансовой стоимости.</p></div></details>
 </section>
 <section id="ideas">
-<div class="heading"><span class="number">04</span><h2>Что выявить и как проверить спрос</h2></div>
-<p class="lead">Начать стоит с интервью с технологами, маркетологами и командой курорта. На каждый объект заводим карточку с автором, владельцем прав, сроком, затратами и источником дохода. Затем сверяем её с договорами и учётом.</p>
+<div class="heading"><span class="number">04</span><h2>Как продавать аудиогид отдельно от экскурсии</h2></div>
+<p class="lead"><b>Объект № 07 — аудиогид по винным тоннелям.</b> Сегодня гости слушают его в рамках <a href="https://visitabrau.ru/tours/ekskursiya-s-audiogidom-i-degustatsiey-igristykh-vin/">экскурсии с дегустацией</a>. Предлагаем использовать часть записей для самостоятельной прогулки «Истории Абрау».</p>
 <div class="pilots">
-<article><div class="kicker">Первый год · медиа</div><h3>Аудиомаршрут по курорту</h3>
-<p><b>Выявить</b> записи, сценарии и фрагменты фильма, которые разрешено использовать вне экскурсии. Согласовать цифровое распространение с авторами.</p>
-<p><b>Проверить спрос</b> на самостоятельную прогулку с платным аудиогидом по QR-коду. Сравнить прибыль на гостя у двух маршрутов с учётом затрат на запись.</p></article>
-<article><div class="kicker">Второй год · ноу-хау</div><h3>Новая серия Zero Alco</h3>
-<p><b>Выявить</b> закрытые настройки обработки, которые сохраняют аромат. Уточнить права партнёров, оформить регламент и ограничить доступ.</p>
-<p><b>Проверить спрос</b> на малой партии безалкогольного вина. Сопоставить маржу на бутылку и долю повторных заказов с текущей серией.</p></article>
-<article><div class="kicker">Третий год · знаки и дизайн</div><h3>Подарочная коллекция</h3>
-<p><b>Выявить</b> свободные названия и согласовать с художником перенос иллюстраций на коробку. Проверить обозначение и подать заявку на знак.</p>
-<p><b>Проверить спрос</b> на два оформления одного набора через Abrau Club. Сравнить долю покупок и прибыль с учётом упаковки и авторского вознаграждения.</p></article>
+<article><div class="kicker">01 · Актив</div><h3>Сценарий и запись</h3>
+<p>Собрать сценарий, исходные аудиофайлы и договоры с автором, диктором и студией. Установить, какая компания группы вправе редактировать запись и продавать онлайн-доступ к ней.</p>
+<p>Если договоры разрешают только показ в рамках экскурсии, сначала согласовать новые условия. Признание прав как НМА в учёте ПАО требует отдельной проверки.</p></article>
+<article><div class="kicker">02 · Продукт</div><h3>Пять остановок за 25 минут</h3>
+<p>Для гостей, которые приехали без брони или не успевают на экскурсию, подготовить пять коротких историй о винном доме. Маршрут проходит по общедоступным местам у озера, без входа в тоннели.</p>
+<p>Первую историю можно послушать бесплатно. Остальные четыре и карта маршрута доступны на телефоне в течение суток за <b>299 ₽</b>.</p></article>
+<article><div class="kicker">03 · Продажи</div><h3>От QR-кода до оплаты</h3>
+<p>Поставить таблички с QR-кодом у стойки отеля и в туристическом центре. Гость открывает первую запись в браузере и оплачивает продолжение без установки приложения.</p>
+<p>За четыре недели сравнить число прослушиваний, оплат и продаж обычных экскурсий в дни с предложением аудиогида и без него.</p></article>
 </div>
-<aside><h3>Как принять решение</h3><p>Масштабировать проект стоит, если права оформлены, а дополнительная прибыль покрывает затраты на запуск и защиту. В учебном сценарии ориентиры роста стоимости составляют 10% для медиа, 20% для ноу-хау и 15% для знаков. Это гипотезы команды для разных групп активов.</p></aside>
+<aside class="model">
+<h3>Сколько продаж нужно для окупаемости?</h3>
+<p>Учебный расчёт на четыре недели. Предположим, что монтаж, карта и запуск стоят <b>60 000 ₽</b>, а комиссия и обслуживание одного заказа — <b>49 ₽</b>. С продажи остаётся 299 − 49 = <b>250 ₽</b> на покрытие затрат.</p>
+<label for="orders">Продажи за четыре недели <output id="quantity" for="orders">400</output></label>
+<input type="range" id="orders" min="0" max="1000" step="10" value="400">
+<div class="numbers" aria-live="polite">
+<div>Выручка<strong id="sales">119 600 ₽</strong></div>
+<div>Переменные затраты<strong id="cost">19 600 ₽</strong></div>
+<div>Результат до налогов<strong id="net">40 000 ₽</strong></div>
+</div>
+<p><b>Точка безубыточности — 240 продаж</b> за четыре недели, или в среднем 9 в день. При 400 продажах после вычета переменных затрат и расходов на запуск остаётся 40 000 ₽.</p>
+<p class="note">Цена и затраты — допущения команды. Расчёт до налогов предполагает, что права уже позволяют переработку. При дополнительных выплатах авторам или снижении прибыли от обычных экскурсий порог окупаемости вырастет.</p>
+</aside>
 </section></main>
 <footer id="sources"><div class="wrap">
 <div class="kicker">Источники и материалы</div>
@@ -330,5 +389,17 @@ openExample();
 const play=document.querySelector('#play');
 play.onclick=()=>{if(busy)return;if(matchMedia('(max-width:850px)').matches)spin.scrollIntoView({block:'center'});spin.click()};
 
+
+const orders = document.getElementById('orders');
+function updateModel(){
+  const n = Number(orders.value);
+  const rubles = value => value.toLocaleString('ru-RU') + ' ₽';
+  document.getElementById('quantity').value = n;
+  document.getElementById('sales').textContent = rubles(n*299);
+  document.getElementById('cost').textContent = rubles(n*49);
+  document.getElementById('net').textContent = rubles(n*250-60000);
+}
+orders.addEventListener('input',updateModel);
+updateModel();
 </script>
 </body></html>
