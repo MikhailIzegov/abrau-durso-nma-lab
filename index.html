@@ -104,7 +104,58 @@ table{font-size:13px}
 .foot{align-items:flex-start;flex-direction:column}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+
+*{min-width:0}
+body{overflow-wrap:break-word}
+.brand svg{stroke:currentColor}
+header{background:none;color:inherit}
+header .kicker,em,#result,.tick,.tick.active{color:inherit}
+nav{border-color:currentColor}
+.links a:hover{color:inherit}
+.game{position:relative}
+#result{margin-top:5px;font-weight:550}
+#result a{display:inline-block}
+article h3{margin-top:10px}
+details>div{max-width:810px}
+summary{justify-content:flex-start}
+small{display:block}
+@media(max-width:600px){.line{flex-wrap:wrap}h1{overflow-wrap:anywhere}nav .links{gap:12px}nav{padding:12px 0;gap:9px}.stats{gap:14px}.stat{font-size:28px}.copy p{font-size:16px}.tick{font-size:12px}#result{font-size:13px}.game{max-width:360px}.pilots{gap:25px}table{font-size:12px}}
+
+:root{--paper:#fff8ef;--ink:#321432;--wine:#a52354;--pine:#321432;--line:#d7b7bd}
+header{background:#ffb8bb;border-bottom:2px solid var(--ink)}
+nav{border-bottom:2px solid var(--ink)}
+.brand,summary,h1,h2,h3,.stat,.cta{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-.045em}
+.brand{font-size:24px}
+.links{font-weight:bold}
+.hero{padding:42px 0 50px}
+.copy{width:54%}
+.copy p{color:inherit;font-size:20px}
+h1{font-size:clamp(52px,6.9vw,99px);line-height:.98;letter-spacing:-.075em;margin:27px 0}
+em{font:italic 1.03em Georgia,serif;color:#8e1644;letter-spacing:-.075em}
+.cta{border:2px solid var(--ink);box-shadow:4px 5px 0 var(--ink);background:#ffed76;color:var(--ink);font-size:19px}
+.cta:active{transform:translate(3px,4px);box-shadow:none}
+.skip{margin-left:25px;font-weight:bold;font-size:16px}
+.dial{background:none}
+.burst{position:absolute;inset:6%;background:#ff653e;clip-path:polygon(50.00% 100.00%,56.73% 92.47%,65.45% 97.55%,69.52% 88.31%,79.39% 90.45%,80.41% 80.41%,90.45% 79.39%,88.31% 69.52%,97.55% 65.45%,92.47% 56.73%,100.00% 50.00%,92.47% 43.27%,97.55% 34.55%,88.31% 30.48%,90.45% 20.61%,80.41% 19.59%,79.39% 9.55%,69.52% 11.69%,65.45% 2.45%,56.73% 7.53%,50.00% 0.00%,43.27% 7.53%,34.55% 2.45%,30.48% 11.69%,20.61% 9.55%,19.59% 19.59%,9.55% 20.61%,11.69% 30.48%,2.45% 34.55%,7.53% 43.27%,0.00% 50.00%,7.53% 56.73%,2.45% 65.45%,11.69% 69.52%,9.55% 79.39%,19.59% 80.41%,20.61% 90.45%,30.48% 88.31%,34.55% 97.55%,43.27% 92.47%)}
+.dial:after{display:none}
+.dial:before{z-index:1;border:2px dashed #ffcdac;inset:16%}
+.tick{background:var(--paper);color:var(--ink);font:bold 16px Arial;border-radius:35px;padding:7px 14px;border:2px solid;transform:translate(-50%,-50%) rotate(-6deg)}
+.tick:nth-child(odd){transform:translate(-50%,-50%) rotate(6deg)}
+.tick.active{background:#ffed76;text-decoration:none}
+#spin{z-index:1;inset:13%}
+#result{font-size:17px;font-weight:bold}
+.stats{border-bottom:2px solid}
+.number{background:#ffed76;border:2px solid var(--ink);color:var(--ink);font:bold 24px/50px Arial;transform:rotate(-7deg)}
+h2{font-size:clamp(32px,3.7vw,49px)}
+aside{background:#ffd9dc;border-radius:22px}
+details{border-top:2px solid var(--ink)}
+summary{letter-spacing:-.03em}
+.pilots article{background:#ffdcdf;border-radius:24px;padding:25px;border:2px solid}
+.pilots article:nth-child(2){background:#fff2a9}
+.pilots article:last-child{background:#ffcfac}
+@media(max-width:850px){.hero{padding:25px 0}.copy{width:100%;text-align:center}h1{font-size:clamp(48px,12vw,78px);margin:20px 0}.copy p{font-size:16px;margin:auto}.tick{font-size:13px;padding:5px 8px}.cta{font-size:16px;padding:12px 16px}.game{width:95%;margin-top:30px}.skip{margin-left:16px;font-size:14px}.number{font-size:18px;line-height:36px}#result{font-size:14px}}
+
+.dial{overflow:visible}#spin{overflow:visible}.tick{max-width:29%}#result a{margin-top:6px;color:var(--wine)}.game{padding-bottom:4px}@media(max-width:380px){.tick{font-size:12px;padding:5px 6px}.skip{margin-left:10px}.cta{padding:12px 13px}}header{overflow-x:clip}</style>
 </head>
 <body>
 <header id="top">
@@ -113,12 +164,8 @@ table{font-size:13px}
 <div class="links"><a href="#company">Компания</a><a href="#portfolio">Активы</a><a href="#income">Доход</a><a href="#ideas">Предложения</a><a href="#sources">Источники</a></div>
 </nav>
 <div class="wrap hero">
-<div class="copy"><div class="kicker">Нематериальные активы</div>
-<h1><em>Абрау-Дюрсо</em><br>Как НМА приносят доход</h1>
-<p>Покупатель узнаёт марку на полке, возвращается за бонусами и берёт билет на экскурсию. Какие права стоят за каждой продажей?</p>
-<a class="cta" href="#company">Начать разбор <span aria-hidden="true">↓</span></a></div>
-<div class="game">
-<div class="dial">
+<div class="copy"><div class="kicker">Игра для аудитории　 /　 5 тем</div><h1>Что стоит<br>за <em>этикеткой?</em></h1><p>Крутите бутылку, обсудите выпавший вопрос и проверьте свой ответ на примере «Абрау-Дюрсо».</p><button class="cta" id="play">Крутить бутылку ↗</button><a class="skip" href="#company">К разбору ↓</a></div><div class="game">
+<div class="dial"><div class="burst" aria-hidden="true"></div>
 <span class="tick" style="--x:50%;--y:5%">Знаки</span>
 <span class="tick" style="--x:93%;--y:36%">ПО</span>
 <span class="tick" style="--x:77%;--y:87%">Ноу-хау</span>
@@ -145,7 +192,7 @@ table{font-size:13px}
 <text x="200" y="315" font-size="9" letter-spacing="3" fill="#842844">БРЮТ</text>
 </g><path d="M150 380Q200 388 250 380" stroke="#0007" stroke-width="6" fill="none"/>
 </svg></button></div>
-<div id="result" aria-live="polite">↻ Нажмите на бутылку, чтобы выбрать пример</div>
+<div id="result" aria-live="polite">Нажмите на бутылку для старта</div>
 </div></div></header>
 <main class="wrap">
 <div class="stats">
@@ -175,7 +222,7 @@ table{font-size:13px}
 <section id="income">
 <div class="heading"><span class="number">03</span><h2>Как права приносят доход</h2></div>
 <p class="lead">Пять групп объединяют все 25 примеров из реестра. Раскройте строку, чтобы увидеть источник дохода и границы оценки.</p>
-<details id="marks" open><summary>Товарные знаки <span>14 объектов · продажи продукции</span></summary>
+<details id="marks"><summary>Товарные знаки <span>14 объектов · продажи продукции</span></summary>
 <div><p><b>ABRAU → игристое вино → продажи в рознице.</b> Знакомое название помогает покупателю найти товар и выбрать более дорогую серию. Под одной маркой можно выводить новые линейки.</p>
 <p>В реестре есть также ABRAU ESTATES и WINEPASS. Регистрация знака сама по себе не доказывает продажи или получение роялти. Для каждого знака нужны сведения об использовании, договорах и продлении охраны.</p></div></details>
 <details id="software"><summary>Программное обеспечение <span>3 объекта · косвенный эффект</span></summary>
@@ -259,9 +306,17 @@ spin.addEventListener('click', async () => {
   const example = document.getElementById(examples[index]);
   const link = document.createElement('a');
   link.href = '#' + example.id;
-  link.textContent = ticks[index].textContent + ' · Разобрать пример ↓';
+  link.textContent = ticks[index].textContent + ' · Проверить ответ ↓';
   link.addEventListener('click', () => { example.open = true; });
-  result.replaceChildren(link);
+  const question = document.createElement('div');
+  question.textContent = [
+    'Как знакомая марка помогает продать новую серию вина?',
+    'Как Abrau Club приносит доход, если компания не продаёт само приложение?',
+    'Чем секретная рецептура отличается от известного всем способа производства?',
+    'Как фильм о винном доме может приносить доход без продажи самого фильма?',
+    'Как проверить, готовы ли покупатели доплатить за оформление бутылки?'
+  ][index];
+  result.replaceChildren(question, link);
   busy = false;
   spin.removeAttribute('aria-disabled');
 });
@@ -271,5 +326,9 @@ function openExample() {
 }
 window.addEventListener('hashchange', openExample);
 openExample();
+
+const play=document.querySelector('#play');
+play.onclick=()=>{if(busy)return;if(matchMedia('(max-width:850px)').matches)spin.scrollIntoView({block:'center'});spin.click()};
+
 </script>
 </body></html>
